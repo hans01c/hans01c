@@ -36,13 +36,13 @@ flowchart LR
 
 | | Project | What I did |
 |:-:|---|---|
-| 🧮 | **SRAM Compute-in-Memory Chip** (65 nm) | Memory-periphery control logic in Verilog, mixed-signal co-simulation in Cadence AMS, periphery and memory-macro layout, full-chip post-layout integration |
 | 📡 | **Time-Interleaved ADC Calibration** | Bare-metal C firmware on a Zynq UltraScale+ that calibrates gain, offset and timing skew between the sub-ADCs of a high-speed ADC |
 
 ## 🛠️ Previously
 
 | | Project | What I did |
 |:-:|---|---|
+| 🧮 | **SRAM Compute-in-Memory Chip** (65 nm) | Memory-periphery control logic in Verilog, mixed-signal co-simulation in Cadence AMS, periphery and memory-macro layout, full-chip post-layout integration |
 | 🤖 | **ITRI: Robotics System Performance** | Profiled ROS 2 and NVIDIA Jetson pipelines for robotic systems; built real-time control experiments |
 | 🖼️ | **FPGA Image Convolution** | Pipelined convolution accelerator, compared against CPU and GPU implementations |
 | 🔁 | **UART on FPGA** | VHDL UART transmitter with memory-mapped registers and a selectable baud-rate generator |
