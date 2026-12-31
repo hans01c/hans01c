@@ -16,22 +16,6 @@ RTL design, mixed-signal verification, and bare-metal software on SoCs.
 
 ---
 
-## 🧭 What I do
-
-```mermaid
-flowchart LR
-    A["🧠 RTL Design<br/>Verilog · SystemVerilog"]:::rtl --> B["🔬 Verification<br/>Questa · Cadence AMS"]:::verif
-    B --> C["📐 Layout & Integration<br/>Virtuoso · DRC/LVS · PEX"]:::layout
-    A --> D["🔌 FPGA / SoC<br/>Vivado · Zynq UltraScale+"]:::soc
-    D --> E["⚙️ Bare-metal Firmware<br/>C on Cortex-A53"]:::fw
-
-    classDef rtl fill:#1f6feb,stroke:#0b3d91,color:#fff
-    classDef verif fill:#8957e5,stroke:#4c2889,color:#fff
-    classDef layout fill:#d29922,stroke:#7d5a10,color:#fff
-    classDef soc fill:#2da44e,stroke:#116329,color:#fff
-    classDef fw fill:#cf222e,stroke:#82071e,color:#fff
-```
-
 ## 🚀 What I'm working on
 
 | | Project | What I'm doing |
