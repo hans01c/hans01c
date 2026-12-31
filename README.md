@@ -34,18 +34,26 @@ flowchart LR
 
 ## 🚀 What I'm working on
 
-| | Project | What I did |
+| | Project | What I'm doing |
 |:-:|---|---|
 | 📡 | **Time-Interleaved ADC Calibration** | Bare-metal C firmware on a Zynq UltraScale+ that calibrates gain, offset and timing skew between the sub-ADCs of a high-speed ADC |
+| ⚡ | **[PulseGEMM](https://github.com/hans01c/PulseGEMM)** | INT8 systolic-array matrix-multiply accelerator in SystemVerilog for the DE1-SoC. A 4×4 array runs 8×8×8 GEMMs on the board, driven from ARM Linux over Avalon-MM; now adding a quantized linear layer with ReLU |
+
+## 📌 Featured projects
+
+| | Project | What I did |
+|:-:|---|---|
+| 🧮 | **[IRIS: Secure SRAM Compute-in-Memory Chip](https://github.com/hans01c/IRIS)**<br/><sub>65 nm · Verilog · Cadence AMS · team of 5</sub> | Designed the 16×16 dual-port 8T output memory, the memory-periphery controller RTL and custom periphery circuits (with a teammate), the transistor-level AMS testbench for the whole memory, and the pad-frame plan. The team's full-chip layout is LVS-correct and meets timing at 200 MHz (not fabricated) |
+| 🧠 | **[5-Stage Pipelined MIPS Processor](https://github.com/hans01c/MIPS_Processor)**<br/><sub>SystemVerilog · Icarus Verilog</sub> | 32-bit core with forwarding, a 64-entry BTB, return-address stack, data cache and precise exceptions. Branch prediction cut CPI from 1.50 to 1.17 on the benchmark loop (simulation) |
+| 🖼️ | **[FPGA Image Convolution](https://github.com/hans01c/FPGA-Image-Convolution)**<br/><sub>SystemVerilog · Arria 10 · AVX/OpenMP · CUDA</sub> | Pipelined 3×3 convolution engine producing 1 pixel per cycle, with a 442 MHz Fmax, compared against CPU and GPU implementations on speed, power and area |
+| 🗺️ | **[FPGA RAM Mapper](https://github.com/hans01c/FPGA-RAM-Mapper)**<br/><sub>C++ · CAD</sub> | CAD tool that maps logical RAMs onto LUTRAM and block RAM, greedily minimizing estimated chip area; maps 69 benchmark circuits in under a second |
+| 🔁 | **[UART Transmitter](https://github.com/hans01c/UART_Transmitter)**<br/><sub>VHDL · DE2-115</sub> | UART transmitter with memory-mapped registers and a selectable baud rate (300 to 38,400 bps), sending live traffic-light controller states as ASCII debug messages |
 
 ## 🛠️ Previously
 
-| | Project | What I did |
+| | Role | What I did |
 |:-:|---|---|
-| 🧮 | **SRAM Compute-in-Memory Chip** (65 nm) | Memory-periphery control logic in Verilog, mixed-signal co-simulation in Cadence AMS, periphery and memory-macro layout, full-chip post-layout integration |
 | 🤖 | **ITRI: Robotics System Performance** | Profiled ROS 2 and NVIDIA Jetson pipelines for robotic systems; built real-time control experiments |
-| 🖼️ | **FPGA Image Convolution** | Pipelined convolution accelerator, compared against CPU and GPU implementations |
-| 🔁 | **UART on FPGA** | VHDL UART transmitter with memory-mapped registers and a selectable baud-rate generator |
 
 ## 🧰 Tech stack
 
@@ -56,6 +64,7 @@ flowchart LR
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Tcl](https://img.shields.io/badge/Tcl-e4cc98?style=flat-square)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
@@ -70,6 +79,7 @@ flowchart LR
 ![Quartus](https://img.shields.io/badge/Quartus-0071C5?style=flat-square&logo=intel&logoColor=white)
 ![Zynq UltraScale+](https://img.shields.io/badge/Zynq_UltraScale%2B-d29922?style=flat-square)
 ![AXI](https://img.shields.io/badge/AXI-6e7781?style=flat-square)
+![Avalon-MM](https://img.shields.io/badge/Avalon--MM-0071C5?style=flat-square)
 ![JESD204B](https://img.shields.io/badge/JESD204B-bf3989?style=flat-square)
 
 **Embedded**<br/>
