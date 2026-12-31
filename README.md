@@ -62,6 +62,7 @@ RTL design, mixed-signal verification, and bare-metal software on SoCs.
 ![AMD Vivado / Vitis](https://img.shields.io/badge/AMD_Vivado_%2F_Vitis-ED1C24?style=flat-square&logo=amd&logoColor=white)
 ![Quartus](https://img.shields.io/badge/Quartus-0071C5?style=flat-square&logo=intel&logoColor=white)
 ![Zynq UltraScale+](https://img.shields.io/badge/Zynq_UltraScale%2B-d29922?style=flat-square)
+![DE1-SoC](https://img.shields.io/badge/DE1--SoC_(Cyclone_V)-0071C5?style=flat-square&logo=intel&logoColor=white)
 ![AXI](https://img.shields.io/badge/AXI-6e7781?style=flat-square)
 ![Avalon-MM](https://img.shields.io/badge/Avalon--MM-0071C5?style=flat-square)
 ![JESD204B](https://img.shields.io/badge/JESD204B-bf3989?style=flat-square)
